@@ -43,4 +43,4 @@ ENV BACKEND_SERVER_URL='http://workmap:8080'
 ENV FRONTEND_SERVER_URL='https://localhost:8443'
 
 # App specific
-ENV CALENDAR_URL: 'https://ace.jlab.org'
+ENV CALENDAR_URL='https://ace.jlab.org/calendar'
